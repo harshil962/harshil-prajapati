@@ -25,6 +25,11 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return {
     title: `${profile.name} — ${profile.role}`,
+    icons: {
+      icon: [{ url: "/favicon.svg?v=3", type: "image/svg+xml" }],
+      shortcut: ["/favicon.svg?v=3"],
+      apple: ["/favicon.svg?v=3"],
+    },
     description: `Personal portfolio of ${profile.name} — ${profile.role}. ${profile.headline}`,
     keywords: [
       profile.name,
