@@ -1,6 +1,6 @@
 # Harshil Prajapati — Portfolio
 
-🌐 **Live website:** [https://harshil-prajapati-txt8.vercel.app/](https://harshil-prajapati-txt8.vercel.app/)
+🌐 **Live website:** [https://harshil-prajapati-three.vercel.app/](https://harshil-prajapati-three.vercel.app/)
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
