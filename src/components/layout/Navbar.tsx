@@ -59,8 +59,11 @@ export function Navbar({ profile = PROFILE_INFO }: NavbarProps) {
           href="/"
           className="group inline-flex items-center gap-2.5 rounded-lg py-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-teal-400/30 bg-teal-400/10 font-mono text-xs font-semibold text-teal-300 transition-colors group-hover:border-teal-400/60 group-hover:bg-teal-400/20">
-            {profile.monogram}
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-teal-300/30 bg-gradient-to-br from-teal-300/20 to-cyan-500/10 text-teal-200 shadow-[0_0_22px_rgba(45,212,191,0.12)] transition-all group-hover:border-teal-200/60 group-hover:shadow-[0_0_26px_rgba(45,212,191,0.24)]" aria-label="HP monogram">
+            <svg viewBox="0 0 40 40" className="h-7 w-7" fill="none" aria-hidden="true">
+              <path d="M8 30V10h8.2a5.2 5.2 0 0 1 0 10.4H8M21 30V10m0 10h7.2a5 5 0 0 0 0-10H21m0 10v10" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />
+              <path d="M5 34h30" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" opacity=".45" />
+            </svg>
           </span>
           <span className="whitespace-nowrap font-display text-sm font-semibold tracking-tight text-white sm:text-base">
             {profile.name}
