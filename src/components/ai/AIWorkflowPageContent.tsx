@@ -11,7 +11,6 @@ import {
   CheckCircle2,
   Code2,
   GitBranch,
-  Github,
   Lightbulb,
   MonitorSmartphone,
   Search,
@@ -109,7 +108,7 @@ const tools = [
     name: "Git & GitHub",
     role: "Track every change",
     detail: "Review what changed, preserve history, collaborate safely, and keep verified work version-controlled.",
-    icon: Github,
+    icon: GitBranch,
   },
 ];
 
