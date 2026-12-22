@@ -336,6 +336,64 @@ export function ShopifyDevelopmentContent() {
         </div>
       </section>
 
+      <section className="border-y border-white/[0.06] bg-white/[0.015] py-16 sm:py-20">
+        <div className="mx-auto grid max-w-6xl gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+          <div>
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-teal-300">End-to-end example</p>
+            <h2 className="mt-3 font-display text-3xl font-bold text-white sm:text-4xl">
+              Recently Viewed Products — Metro Shoes
+            </h2>
+            <p className="mt-4 leading-relaxed text-slate-400">
+              A practical storefront feature from my portfolio project: record
+              the products a visitor views, then display that visitor-specific
+              history back on the Shopify storefront.
+            </p>
+            <div className="mt-6 space-y-4">
+              <div className="flex gap-3">
+                <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-teal-400/10 font-mono text-xs text-teal-200">01</span>
+                <div><h3 className="text-sm font-semibold text-white">Liquid + HTML</h3><p className="mt-1 text-sm leading-relaxed text-slate-400">A Shopify section renders product cards using product data and reusable markup.</p></div>
+              </div>
+              <div className="flex gap-3">
+                <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-sky-400/10 font-mono text-xs text-sky-200">02</span>
+                <div><h3 className="text-sm font-semibold text-white">JavaScript</h3><p className="mt-1 text-sm leading-relaxed text-slate-400">The storefront tracks product views and communicates with the Django REST endpoints using POST and GET requests.</p></div>
+              </div>
+              <div className="flex gap-3">
+                <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-violet-400/10 font-mono text-xs text-violet-200">03</span>
+                <div><h3 className="text-sm font-semibold text-white">CSS</h3><p className="mt-1 text-sm leading-relaxed text-slate-400">The product list is styled to fit the storefront and adapt to smaller screens.</p></div>
+              </div>
+              <div className="flex gap-3">
+                <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-amber-400/10 font-mono text-xs text-amber-200">04</span>
+                <div><h3 className="text-sm font-semibold text-white">Django REST + Supabase</h3><p className="mt-1 text-sm leading-relaxed text-slate-400">The API stores and retrieves visitor-specific history while preserving Supabase persistence.</p></div>
+              </div>
+            </div>
+            <Link href="/projects/metro-shoes-recently-viewed" className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-teal-300 transition-colors hover:text-teal-200">
+              Read the project details <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+          <div className="flex flex-col justify-center rounded-2xl border border-white/10 bg-[#0d1017] p-5 sm:p-6">
+            <div className="flex items-center justify-between gap-3">
+              <span className="font-mono text-xs text-slate-400">Feature flow</span>
+              <span className="rounded-md border border-teal-400/20 bg-teal-400/[0.07] px-2 py-1 font-mono text-[10px] text-teal-200">Storefront integration</span>
+            </div>
+            <div className="mt-6 space-y-3">
+              {[
+                ["Shopper opens a product", "Shopify product page"],
+                ["JavaScript records the view", "POST /api/recently-viewed/"],
+                ["Django API saves the history", "Supabase persistence"],
+                ["Storefront requests recent items", "GET /api/recently-viewed/{visitor_id}/"],
+                ["Liquid section displays product cards", "Responsive Shopify UI"],
+              ].map(([heading, detail], index) => (
+                <div key={heading} className="flex items-center gap-3 rounded-xl border border-white/[0.07] bg-white/[0.025] p-3">
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-white/[0.06] font-mono text-[10px] text-teal-200">{index + 1}</span>
+                  <div className="min-w-0"><p className="text-sm font-medium text-white">{heading}</p><p className="mt-0.5 break-all font-mono text-[10px] text-slate-500">{detail}</p></div>
+                </div>
+              ))}
+            </div>
+            <p className="mt-5 text-xs leading-relaxed text-slate-500">This is an implementation example from the Metro Shoes portfolio project, not a claim that every client store uses the same architecture.</p>
+          </div>
+        </div>
+      </section>
+
       <section className="py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
