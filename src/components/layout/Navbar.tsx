@@ -59,10 +59,10 @@ export function Navbar({ profile = PROFILE_INFO }: NavbarProps) {
           href="/"
           className="group inline-flex items-center gap-2.5 rounded-lg py-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-teal-300/30 bg-gradient-to-br from-teal-300/20 to-cyan-500/10 text-teal-200 shadow-[0_0_22px_rgba(45,212,191,0.12)] transition-all group-hover:border-teal-200/60 group-hover:shadow-[0_0_26px_rgba(45,212,191,0.24)]" aria-label="HP monogram">
-            <svg viewBox="0 0 40 40" className="h-7 w-7" fill="none" aria-hidden="true">
-              <path d="M8 30V10h8.2a5.2 5.2 0 0 1 0 10.4H8M21 30V10m0 10h7.2a5 5 0 0 0 0-10H21m0 10v10" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />
-              <path d="M5 34h30" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" opacity=".45" />
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-md bg-black transition-transform group-hover:scale-105" aria-label="HP monogram">
+            <svg viewBox="0 0 100 64" className="h-8 w-8" role="img" aria-hidden="true">
+              <path d="M10 54 22 10h12L23 54H10Zm16-27h34l-3 11H23l3-11Zm10 27 5-16h12l-5 16H36Z" fill="#fff"/>
+              <path d="M45 10h25c15 0 24 8 24 21 0 14-11 23-27 23H61l3-11h5c8 0 13-4 13-11 0-6-4-10-12-10H42l3-12Z" fill="#fff"/>
             </svg>
           </span>
           <span className="whitespace-nowrap font-display text-sm font-semibold tracking-tight text-white sm:text-base">
