@@ -15,6 +15,7 @@ const NAV_LINKS = [
   { label: "Skills", href: "/#skills" },
   { label: "Experience", href: "/experience" },
   { label: "AI Workflow", href: "/ai-workflow" },
+  { label: "Shopify Dev", href: "/shopify-development" },
   { label: "Resume", href: "/resume" },
   { label: "Contact", href: "/contact" },
 ];
@@ -78,6 +79,7 @@ export function Navbar({ profile = PROFILE_INFO }: NavbarProps) {
               (link.href === "/projects" && pathname.startsWith("/projects")) ||
               (link.href === "/experience" && pathname === "/experience") ||
               (link.href === "/ai-workflow" && pathname === "/ai-workflow") ||
+              (link.href === "/shopify-development" && pathname === "/shopify-development") ||
               (link.href === "/resume" && pathname === "/resume") ||
               (link.href === "/contact" && pathname === "/contact");
             return (
@@ -159,6 +161,7 @@ export function Navbar({ profile = PROFILE_INFO }: NavbarProps) {
                     pathname.startsWith("/projects")) ||
                   (link.href === "/experience" && pathname === "/experience") ||
                   (link.href === "/ai-workflow" && pathname === "/ai-workflow") ||
+                  (link.href === "/shopify-development" && pathname === "/shopify-development") ||
                   (link.href === "/resume" && pathname === "/resume") ||
                   (link.href === "/contact" && pathname === "/contact");
                 return (
