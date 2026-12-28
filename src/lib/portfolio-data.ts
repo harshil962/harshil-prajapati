@@ -109,7 +109,12 @@ export const getPublicProjects = cache(
         orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }],
       });
 
-      return rows.map(mapProjectRow);
+      const databaseProjects = rows.map(mapProjectRow);
+      const databaseSlugs = new Set(databaseProjects.map((project) => project.slug));
+      const staticProjects = SELECTED_PROJECTS.filter(
+        (project) => !databaseSlugs.has(project.slug)
+      );
+      return [...databaseProjects, ...staticProjects];
     } catch {
       logDatabaseFallback("projects");
       return SELECTED_PROJECTS;
@@ -129,7 +134,7 @@ export const getPublicProjectBySlug = cache(
       });
 
       if (!row) {
-        return null;
+        return SELECTED_PROJECTS.find((item) => item.slug === slug) ?? null;
       }
 
       return mapProjectRow(row);

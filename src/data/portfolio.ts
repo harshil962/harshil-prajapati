@@ -86,6 +86,34 @@ export const SELECTED_PROJECTS: PortfolioProject[] = [
     ],
     githubUrl: "https://github.com/harshil962",
   },
+  {
+    id: "hyou-jewellery",
+    slug: "hyou-jewellery-shopify-store",
+    title: "HYOU Jewellery",
+    subtitle: "Shopify Storefront Development · Live E-Commerce Store",
+    status: "Implemented Integration",
+    category: "Shopify Theme Development",
+    summary:
+      "A live Shopify jewellery storefront built around a responsive shopping experience, product discovery, collection navigation, editorial campaign sections, and store-locator content. The project demonstrates theme customization and storefront implementation on a real Shopify store.",
+    highlights: [
+      "Responsive Shopify storefront with campaign slideshow and editorial content sections",
+      "Product discovery through bestseller and new-arrival carousels",
+      "Collection-led navigation for jewellery categories and curated collections",
+      "Product, collection, cart, search, account, and recently viewed storefront experiences",
+      "Store-locator section and customer-focused content areas",
+      "Live storefront remains hosted and managed independently on Shopify",
+    ],
+    technologies: [
+      "Shopify",
+      "Shopify Liquid",
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Shopify Theme Editor",
+      "Responsive Design",
+    ],
+    liveUrl: "https://e-comnmerce.myshopify.com/",
+  },
 ];
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
